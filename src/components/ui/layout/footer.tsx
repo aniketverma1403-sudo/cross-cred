@@ -10,7 +10,7 @@ import {
 
 const COPYRIGHT_YEAR = 2026;
 
-function GitHubIcon({ className = "h-[18px] w-[18px]" }: { className?: string }) {
+function GitHubIcon({ className = "h-4.5 w-4.5" }: { className?: string }) {
   return (
     <svg
       viewBox="0 0 24 24"
@@ -23,7 +23,7 @@ function GitHubIcon({ className = "h-[18px] w-[18px]" }: { className?: string })
   );
 }
 
-function LinkedInIcon({ className = "h-[18px] w-[18px]" }: { className?: string }) {
+function LinkedInIcon({ className = "h-4.5 w-4.5" }: { className?: string }) {
   return (
     <svg
       viewBox="0 0 24 24"
@@ -83,8 +83,8 @@ export function Footer() {
             <div className="mt-6 flex items-center gap-4">
               <Globe2 size={18} className="text-emerald-300" />
               <Mail size={18} className="text-emerald-300" />
-              <GitHubIcon className="h-[18px] w-[18px] text-emerald-300" />
-              <LinkedInIcon className="h-[18px] w-[18px] text-emerald-300" />
+              <GitHubIcon className="h-4.5 w-4.5 text-emerald-300" />
+              <LinkedInIcon className="h-4.5 w-4.5 text-emerald-300" />
             </div>
           </div>
 
